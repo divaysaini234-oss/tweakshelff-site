@@ -1,0 +1,44 @@
+{
+  "$schema": "https://github.com/SideStore/sidestore-source-types/raw/main/schema.json",
+  "name": "TweakShelf",
+  "identifier": "dev.pages.tweakshelff.source",
+  "subtitle": "Tested no-jailbreak iOS tweaks & open-source tools",
+  "description": "Curated index of official open-source iOS customization apps. All downloads point directly to original developer GitHub releases.",
+  "website": "https://tweakshelff.pages.dev",
+  "tintColor": "#0A84FF",
+  "apps": [
+    {
+      "name": "Camlo",
+      "bundleIdentifier": "com.kianuni.Camlo",
+      "developerName": "Kianuni",
+      "subtitle": "Animated lock-screen & .tendies wallpaper studio",
+      "localizedDescription": "Create, preview at 120Hz, and export Core Animation (.tendies / CAML) dynamic and swipe-morphing lock-screen wallpapers.\n\nCompatibility: On-device computer-free apply works on iOS/iPadOS 26.0–27.3 beta 1 (patched in 27.3 beta 2). Creation, preview, and .tendies export continue to work on all supported versions. Preserve App Group entitlements when signing for direct apply.\n\nSource: Official Kianuni/Camlo GitHub Release.",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png",
+      "tintColor": "#6B4EFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.5",
+          "buildVersion": "28",
+          "date": "2026-12-12T13:40:42Z",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+          "size": 9566762,
+          "sha256": "69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d",
+          "minOSVersion": "26.0",
+          "localizedDescription": "Fixes on-device Day/Night dark mode switching and Studio swap button, plus smoother 120Hz Vault live preview transitions."
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Welcome to TweakShelf",
+      "identifier": "tweakshelff-launch-001",
+      "caption": "Every app links straight to official developer releases. Join @tweakshelff on Telegram for iOS update alerts and .tendies wallpaper drops.",
+      "date": "2026-12-31",
+      "tintColor": "#0A84FF",
+      "notify": false,
+      "url": "https://t.me/tweakshelff"
+    }
+  ]
+}
