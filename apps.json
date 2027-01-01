@@ -28,6 +28,72 @@
           "localizedDescription": "Fixes on-device Day/Night dark mode switching and Studio swap button, plus smoother 120Hz Vault live preview transitions."
         }
       ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "localizedDescription": "Run additional IPAs inside a single container slot to work around the free Apple ID 3-app limit.\n\nCompatibility: iOS 15.0+ (Multitasking on iOS 16.0+). Standalone installs require SideStore 0.6.2+ or AltStore 2.2.1+. For a fresh setup, the combined LiveContainer+SideStore.ipa bundle (35403538 bytes) is available on the official GitHub releases page.\n\nSource: Official LiveContainer GitHub release (3.8.0).",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "tintColor": "#0784FC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17",
+          "localizedDescription": "Stable v3.8.0 release pointing directly to the official standalone LiveContainer.ipa asset. Requires SideStore 0.6.2+ or AltStore 2.2.1+ for standalone installation.",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "sha256": "b6fea95e30083382e29ffef88fa1aaa40b5069e1112e5307d490dab04648bba6",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug Team",
+      "subtitle": "On-device JIT enabler and device toolbox.",
+      "localizedDescription": "On-device debugger, JIT enabler, and developer toolbox for iOS 17.4+ powered by idevice.\n\nCompatibility: Stable on iOS 17.4–18.x; limited app compatibility on iOS 26.0+. Requires a pairing file and loopback VPN setup (v3.4.0 migrated loopback VPN to Clash Mi using loopback.yaml). Cannot be natively used inside LiveContainer to enable JIT for the same LiveContainer.\n\nSource: Official StikDebug GitHub release (3.4.0) / stikdebug.xyz/index.json.",
+      "iconURL": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
+      "tintColor": "#3B86F7",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "localizedDescription": "Loopback VPN migration, proper Apple TV support, Swipterm added to supported apps (PR #505), and miscellaneous fixes including #507.",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "sha256": "15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Pocket Poster",
+      "bundleIdentifier": "com.lemin.Pocket-Poster",
+      "developerName": "leminlimez",
+      "subtitle": "Dynamic .tendies & video PosterBoard wallpapers",
+      "localizedDescription": "Apply custom .tendies and animated video wallpapers through PosterBoard.\n\nCompatibility: Info.plist lists minimum iOS 16.0; practical wallpaper support is generally iOS 17–26.1 (CarPlay wallpapers unavailable on iOS 26.0). Requires grabbing your app hash once on desktop via Nugget.\n\nSource: Official leminlimez/Pocket-Poster GitHub release (v3.0).",
+      "iconURL": "https://raw.githubusercontent.com/leminlimez/Pocket-Poster/main/Pocket%20Poster/Assets.xcassets/AppIcon.appiconset/pocket_poster.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0",
+          "buildVersion": "0",
+          "date": "2025-08-29",
+          "localizedDescription": "Official Pocket Poster v3.0 release pointing directly to Pocket_Poster.ipa on GitHub.",
+          "downloadURL": "https://github.com/leminlimez/Pocket-Poster/releases/download/v3.0/Pocket_Poster.ipa",
+          "size": 13686800,
+          "sha256": "0306c349a4292ca3c40647a48bf8959f4b8d9fa7793cab444d2f79f23d4aaaf7",
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "news": [
